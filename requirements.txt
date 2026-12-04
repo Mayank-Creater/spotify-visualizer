@@ -1,0 +1,9 @@
+cffi==2.1.1
+dbus-next==0.2.3
+numpy==2.5.5
+pycparser==3.12
+pygame-ce==2.5.8
+PyQt6==6.12.1
+PyQt6-Qt6==6.12.1
+PyQt6_sip==13.13.1
+SoundCard==0.4.6
